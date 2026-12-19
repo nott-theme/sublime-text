@@ -1,0 +1,200 @@
+{
+  "name": "NOTT Nótt",
+  "author": "NOTT",
+  "variables": {
+    "night": "#000000",
+    "base": "#151517",
+    "raised": "#1E1E21",
+    "line": "#2B2B2F",
+    "selection": "#37324E",
+    "muted": "#686870",
+    "comment": "#828FA1",
+    "fg2": "#BABAC0",
+    "fg": "#ECECF0",
+    "rose": "#FD86A6",
+    "red": "#FD7D55",
+    "orange": "#FDA66F",
+    "yellow": "#F6D768",
+    "emerald": "#71E5AC",
+    "cyan": "#61EDED",
+    "blue": "#99C1FD",
+    "violet": "#9E95FC",
+    "core": "#F43F5E",
+    "success": "#7DD3A8",
+    "warning": "#F0C36A",
+    "danger": "#FF8A8A"
+  },
+  "globals": {
+    "background": "var(base)",
+    "foreground": "var(fg)",
+    "invisibles": "var(muted)",
+    "caret": "var(core)",
+    "block_caret": "var(core)",
+    "line_highlight": "var(raised)",
+    "misspelling": "var(danger)",
+    "fold_marker": "var(fg2)",
+    "minimap_border": "var(line)",
+    "accent": "var(fg2)",
+    "gutter": "var(base)",
+    "gutter_foreground": "var(muted)",
+    "gutter_foreground_highlight": "var(fg2)",
+    "line_diff_added": "var(success)",
+    "line_diff_modified": "var(warning)",
+    "line_diff_deleted": "var(danger)",
+    "selection": "var(selection)",
+    "selection_border": "var(line)",
+    "inactive_selection": "var(raised)",
+    "find_highlight": "var(selection)",
+    "find_highlight_foreground": "var(fg)",
+    "highlight": "var(line)",
+    "guide": "var(line)",
+    "active_guide": "var(muted)",
+    "stack_guide": "var(line)",
+    "brackets_options": "underline",
+    "brackets_foreground": "var(fg)",
+    "bracket_contents_options": "underline",
+    "bracket_contents_foreground": "var(fg2)",
+    "tags_options": "stippled_underline",
+    "tags_foreground": "var(cyan)",
+    "shadow": "var(night)"
+  },
+  "rules": [
+    {
+      "name": "Comments",
+      "scope": "comment, punctuation.definition.comment",
+      "foreground": "var(comment)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Keywords, storage and control flow",
+      "scope": "keyword, keyword.control, keyword.declaration, storage, storage.type, storage.modifier, keyword.operator.word, keyword.operator.new, keyword.operator.expression, keyword.operator.logical.python, keyword.operator.typeof, keyword.operator.instanceof, meta.preprocessor, entity.name.function.preprocessor",
+      "foreground": "var(rose)"
+    },
+    {
+      "name": "Operators",
+      "scope": "keyword.operator",
+      "foreground": "var(fg)"
+    },
+    {
+      "name": "Template braces and interpolation",
+      "scope": "punctuation.section.interpolation, punctuation.definition.template-expression, meta.interpolation punctuation.section",
+      "foreground": "var(rose)"
+    },
+    {
+      "name": "Functions and methods",
+      "scope": "entity.name.function, meta.function-call variable.function, variable.function, support.function",
+      "foreground": "var(emerald)"
+    },
+    {
+      "name": "Built-in functions",
+      "scope": "support.function.builtin",
+      "foreground": "var(cyan)"
+    },
+    {
+      "name": "Classes, types and interfaces",
+      "scope": "entity.name.class, entity.name.type, entity.name.struct, entity.name.enum, entity.name.interface, entity.name.trait, entity.other.inherited-class, support.class, support.type",
+      "foreground": "var(blue)"
+    },
+    {
+      "name": "Built-in and primitive types",
+      "scope": "support.type.primitive, support.type.builtin, storage.type.primitive, entity.name.type.primitive",
+      "foreground": "var(cyan)"
+    },
+    {
+      "name": "Regular expressions and escapes",
+      "scope": "string.regexp, constant.character.escape",
+      "foreground": "var(cyan)"
+    },
+    {
+      "name": "Tags and attributes",
+      "scope": "entity.name.tag, entity.other.attribute-name, meta.annotation, storage.type.annotation",
+      "foreground": "var(cyan)"
+    },
+    {
+      "name": "Strings",
+      "scope": "string, string.quoted, string.template, punctuation.definition.string",
+      "foreground": "var(yellow)"
+    },
+    {
+      "name": "Numbers, booleans and null",
+      "scope": "constant.numeric, constant.language.boolean, constant.language.null, constant.language.undefined, constant.language.none, constant.language.nil",
+      "foreground": "var(orange)"
+    },
+    {
+      "name": "Parameters",
+      "scope": "variable.parameter",
+      "foreground": "var(orange)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Language variables, named constants and generics",
+      "scope": "variable.language, constant.language, constant.other, constant.other.caps, variable.other.constant, entity.name.type.parameter, meta.generic entity.name.type",
+      "foreground": "var(violet)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Variables, properties and punctuation",
+      "scope": "variable, variable.other, variable.other.property, variable.other.member, meta.property-name, punctuation",
+      "foreground": "var(fg)"
+    },
+    {
+      "name": "Invalid and errors",
+      "scope": "invalid, invalid.illegal, invalid.deprecated",
+      "foreground": "var(red)"
+    },
+    {
+      "name": "Diff inserted",
+      "scope": "markup.inserted, meta.diff.header.to-file",
+      "foreground": "var(emerald)"
+    },
+    {
+      "name": "Diff deleted",
+      "scope": "markup.deleted, meta.diff.header.from-file",
+      "foreground": "var(red)"
+    },
+    {
+      "name": "Diff changed",
+      "scope": "markup.changed",
+      "foreground": "var(warning)"
+    },
+    {
+      "name": "Markup headings",
+      "scope": "markup.heading",
+      "foreground": "var(blue)",
+      "font_style": "bold"
+    },
+    {
+      "name": "Markup links",
+      "scope": "markup.underline.link, markup.underline.link.markdown",
+      "foreground": "var(blue)"
+    },
+    {
+      "name": "Markup bold",
+      "scope": "markup.bold",
+      "foreground": "var(fg)",
+      "font_style": "bold"
+    },
+    {
+      "name": "Markup italic",
+      "scope": "markup.italic",
+      "foreground": "var(fg)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Markup raw and inline code",
+      "scope": "markup.raw, markup.inline.raw",
+      "foreground": "var(yellow)"
+    },
+    {
+      "name": "Markup quote",
+      "scope": "markup.quote",
+      "foreground": "var(comment)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Markup list markers",
+      "scope": "markup.list punctuation.definition.list_item",
+      "foreground": "var(rose)"
+    }
+  ]
+}
