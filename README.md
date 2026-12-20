@@ -6,26 +6,18 @@ Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/n
 
 ## Install
 
-Install with [Package Control](https://packagecontrol.io):
-
-1. Open the Command Palette with `cmd-shift-p` on macOS or `ctrl-shift-p` on Linux and Windows.
-2. Run **Package Control: Install Package**.
-3. Search for `NOTT Color Scheme` and install it.
-4. Run **UI: Select Color Scheme** and choose **NOTT Nótt** or **NOTT Dagr**.
-
-## Manual install
-
-1. Clone this repository into your Sublime Text `Packages` directory:
-
-   - macOS: `~/Library/Application Support/Sublime Text/Packages/NOTT`
-   - Linux: `~/.config/sublime-text/Packages/NOTT`
-   - Windows: `%APPDATA%\Sublime Text\Packages\NOTT`
+1. Clone this repository into your Sublime Text `Packages` directory, as a folder named `NOTT`:
 
    ```sh
-   git clone https://github.com/nott-theme/sublime-text.git NOTT
+   # macOS
+   git clone https://github.com/nott-theme/sublime-text.git "$HOME/Library/Application Support/Sublime Text/Packages/NOTT"
+   # Linux
+   git clone https://github.com/nott-theme/sublime-text.git ~/.config/sublime-text/Packages/NOTT
    ```
 
-2. Open the Command Palette, run **UI: Select Color Scheme**, and choose **NOTT Nótt** or **NOTT Dagr**.
+   On Windows, clone it into `%APPDATA%\Sublime Text\Packages\NOTT`.
+
+2. Open the Command Palette with `cmd-shift-p` on macOS or `ctrl-shift-p` on Linux and Windows, run **UI: Select Color Scheme**, and choose **NOTT Nótt** or **NOTT Dagr**.
 
 ## Contributing
 
