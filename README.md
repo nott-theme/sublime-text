@@ -1,6 +1,6 @@
 # NOTT for Sublime Text
 
-Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Sublime Text.
+Nótt, Rökkr and Dagr, the dark, graphite and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Sublime Text.
 
 <!-- screenshot -->
 
@@ -17,7 +17,7 @@ Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/n
 
    On Windows, clone it into `%APPDATA%\Sublime Text\Packages\NOTT`.
 
-2. Open the Command Palette with `cmd-shift-p` on macOS or `ctrl-shift-p` on Linux and Windows, run **UI: Select Color Scheme**, and choose **NOTT Nótt** or **NOTT Dagr**.
+2. Open the Command Palette with `cmd-shift-p` on macOS or `ctrl-shift-p` on Linux and Windows, run **UI: Select Color Scheme**, and choose **NOTT Nótt**, **NOTT Rökkr** or **NOTT Dagr**.
 
 ## Contributing
 
