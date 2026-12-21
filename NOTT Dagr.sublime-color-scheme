@@ -102,8 +102,9 @@
     },
     {
       "name": "Regular expressions and escapes",
-      "scope": "string.regexp, constant.character.escape",
-      "foreground": "var(cyan)"
+      "scope": "string.regexp, string.regexp keyword, string.regexp keyword.control, string.regexp keyword.operator, string.regexp constant, string.regexp constant.other, string.regexp constant.character, string.regexp punctuation, string.regexp punctuation.definition.string, constant.character.escape",
+      "foreground": "var(cyan)",
+      "font_style": ""
     },
     {
       "name": "Tags and attributes",
@@ -118,7 +119,8 @@
     {
       "name": "Numbers, booleans and null",
       "scope": "constant.numeric, constant.language.boolean, constant.language.null, constant.language.undefined, constant.language.none, constant.language.nil",
-      "foreground": "var(orange)"
+      "foreground": "var(orange)",
+      "font_style": ""
     },
     {
       "name": "Parameters",
@@ -128,7 +130,7 @@
     },
     {
       "name": "Language variables, named constants and generics",
-      "scope": "variable.language, constant.language, constant.other, constant.other.caps, variable.other.constant, entity.name.type.parameter, meta.generic entity.name.type",
+      "scope": "variable.language, constant.language, constant.other, constant.other.caps, variable.other.constant, entity.name.type.parameter, variable.parameter.type, meta.generic entity.name.type",
       "foreground": "var(violet)",
       "font_style": "italic"
     },
